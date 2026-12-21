@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">手動旋轉螢幕</string>
+    <string name="tile_label">螢幕方向</string>
+    <string name="mode_auto">自動旋轉</string>
+    <string name="mode_portrait">直向</string>
+    <string name="mode_landscape">橫向</string>
+    <string name="mode_reverse_landscape">橫向（反向）</string>
+    <string name="tile_needs_permission">需要權限</string>
+    <string name="setup_title">螢幕旋轉圖塊</string>
+    <string name="step1_title">1. 允許修改系統設定</string>
+    <string name="step1_granted">✓ 已允許</string>
+    <string name="step1_desc">若要變更螢幕方向，請允許此應用程式「修改系統設定」。</string>
+    <string name="step1_button">前往權限設定</string>
+    <string name="step2_title">2. 將圖塊新增到快速設定面板</string>
+    <string name="step2_button">新增圖塊</string>
+    <string name="step2_manual">請在快速設定面板中點選鉛筆（編輯）按鈕，新增「螢幕方向」圖塊。</string>
+    <string name="step3_title">3. （建議）關閉系統內建的旋轉按鈕</string>
+    <string name="step3_desc">自動旋轉關閉時，每次把手機轉成橫向，螢幕角落都會出現一個小小的旋轉按鈕。現在可以用這個圖塊切換方向，建議把那個按鈕關掉。\n\n① 從螢幕頂端向下滑動，開啟快速設定面板。\n② 長按「直向」（鎖頭圖示）或「自動旋轉」按鈕。\n③ 關閉在螢幕底部顯示旋轉按鈕的選項。\n\n關閉一次後會一直保持，此應用程式的圖塊照常可用。</string>
+    <string name="usage_note">每次點選圖塊，都會在直向和橫向之間切換。如果一開始開啟了自動旋轉，切回直向時自動旋轉也會重新開啟。</string>
+    <string name="toast_tile_added">已新增圖塊。</string>
+    <string name="toast_tile_already_added">圖塊已經新增過了。</string>
+    <string name="toast_tile_not_added">未新增圖塊。</string>
+    <string name="toast_tile_failed">無法新增圖塊。請在快速設定的編輯畫面中手動新增。</string>
+</resources>

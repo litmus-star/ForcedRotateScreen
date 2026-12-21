@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Rotação manual</string>
+    <string name="tile_label">Orientação da tela</string>
+    <string name="mode_auto">Girar automaticamente</string>
+    <string name="mode_portrait">Retrato</string>
+    <string name="mode_landscape">Paisagem</string>
+    <string name="mode_reverse_landscape">Paisagem (invertida)</string>
+    <string name="tile_needs_permission">Permissão necessária</string>
+    <string name="setup_title">Bloco de rotação da tela</string>
+    <string name="step1_title">1. Permitir modificar as configurações do sistema</string>
+    <string name="step1_granted">✓ Permitido</string>
+    <string name="step1_desc">Para mudar a orientação da tela, permita que este app possa \"Modificar configurações do sistema\".</string>
+    <string name="step1_button">Abrir configurações de permissão</string>
+    <string name="step2_title">2. Adicionar o bloco às Configurações rápidas</string>
+    <string name="step2_button">Adicionar bloco</string>
+    <string name="step2_manual">Abra as Configurações rápidas, toque no botão de lápis (editar) e adicione o bloco \"Orientação da tela\".</string>
+    <string name="step3_title">3. (Recomendado) Desativar o botão de rotação do sistema</string>
+    <string name="step3_desc">Quando a rotação automática está desativada, um pequeno botão de rotação aparece no canto da tela sempre que você inclina o celular de lado. Como agora você muda a orientação com este bloco, é mais prático desativar esse botão.\n\n① Deslize para baixo a partir do topo da tela para abrir as Configurações rápidas.\n② Toque e segure o botão \"Retrato\" (ícone de cadeado) ou \"Girar automaticamente\".\n③ Desative a opção que mostra o botão de rotação na parte inferior da tela.\n\nDepois de desativada, ela continua assim, e o bloco deste app funciona normalmente.</string>
+    <string name="usage_note">Cada toque no bloco alterna entre retrato e paisagem. Se a rotação automática estava ativada no início, ela é reativada quando você volta para retrato.</string>
+    <string name="toast_tile_added">Bloco adicionado.</string>
+    <string name="toast_tile_already_added">O bloco já foi adicionado.</string>
+    <string name="toast_tile_not_added">O bloco não foi adicionado.</string>
+    <string name="toast_tile_failed">Não foi possível adicionar o bloco. Adicione-o pela tela de edição das Configurações rápidas.</string>
+</resources>

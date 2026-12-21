@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">手动旋转屏幕</string>
+    <string name="tile_label">屏幕方向</string>
+    <string name="mode_auto">自动旋转</string>
+    <string name="mode_portrait">竖屏</string>
+    <string name="mode_landscape">横屏</string>
+    <string name="mode_reverse_landscape">横屏（反向）</string>
+    <string name="tile_needs_permission">需要权限</string>
+    <string name="setup_title">屏幕旋转磁贴</string>
+    <string name="step1_title">1. 允许修改系统设置</string>
+    <string name="step1_granted">✓ 已允许</string>
+    <string name="step1_desc">要更改屏幕方向，请允许此应用“修改系统设置”。</string>
+    <string name="step1_button">前往权限设置</string>
+    <string name="step2_title">2. 将磁贴添加到快捷设置面板</string>
+    <string name="step2_button">添加磁贴</string>
+    <string name="step2_manual">请在快捷设置面板中点按铅笔（编辑）按钮，添加“屏幕方向”磁贴。</string>
+    <string name="step3_title">3. （推荐）关闭系统自带的旋转按钮</string>
+    <string name="step3_desc">自动旋转关闭时，每次把手机横过来，屏幕角落都会出现一个小小的旋转按钮。现在可以用这个磁贴切换方向，建议把那个按钮关掉。\n\n① 从屏幕顶部向下滑动，打开快捷设置面板。\n② 长按“竖屏”（锁形图标）或“自动旋转”按钮。\n③ 关闭在屏幕底部显示旋转按钮的选项。\n\n关闭一次后会一直保持，此应用的磁贴照常可用。</string>
+    <string name="usage_note">每次点按磁贴，都会在竖屏和横屏之间切换。如果一开始开启了自动旋转，切回竖屏时自动旋转也会重新开启。</string>
+    <string name="toast_tile_added">已添加磁贴。</string>
+    <string name="toast_tile_already_added">磁贴已经添加过了。</string>
+    <string name="toast_tile_not_added">未添加磁贴。</string>
+    <string name="toast_tile_failed">无法添加磁贴。请在快捷设置的编辑界面中手动添加。</string>
+</resources>

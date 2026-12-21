@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Rotación manual</string>
+    <string name="tile_label">Orientación de pantalla</string>
+    <string name="mode_auto">Girar automáticamente</string>
+    <string name="mode_portrait">Vertical</string>
+    <string name="mode_landscape">Horizontal</string>
+    <string name="mode_reverse_landscape">Horizontal (invertida)</string>
+    <string name="tile_needs_permission">Se necesita permiso</string>
+    <string name="setup_title">Mosaico de rotación de pantalla</string>
+    <string name="step1_title">1. Permitir modificar los ajustes del sistema</string>
+    <string name="step1_granted">✓ Permitido</string>
+    <string name="step1_desc">Para cambiar la orientación de la pantalla, permite que esta app pueda \"Modificar ajustes del sistema\".</string>
+    <string name="step1_button">Ir a los ajustes de permisos</string>
+    <string name="step2_title">2. Añadir el mosaico a los ajustes rápidos</string>
+    <string name="step2_button">Añadir mosaico</string>
+    <string name="step2_manual">Abre los ajustes rápidos, toca el botón del lápiz (editar) y añade el mosaico \"Orientación de pantalla\".</string>
+    <string name="step3_title">3. (Recomendado) Desactivar el botón de rotación del sistema</string>
+    <string name="step3_desc">Cuando la rotación automática está desactivada, aparece un pequeño botón de rotación en una esquina de la pantalla cada vez que inclinas el teléfono hacia un lado. Como ahora cambias la orientación con este mosaico, es más cómodo desactivar ese botón.\n\n① Desliza hacia abajo desde la parte superior para abrir los ajustes rápidos.\n② Mantén pulsado el botón \"Vertical\" (icono de candado) o \"Girar automáticamente\".\n③ Desactiva la opción que muestra el botón de rotación en la parte inferior de la pantalla.\n\nUna vez desactivada, se mantiene así, y el mosaico de esta app sigue funcionando con normalidad.</string>
+    <string name="usage_note">Cada vez que tocas el mosaico, cambia entre vertical y horizontal. Si la rotación automática estaba activada al principio, se vuelve a activar al regresar a vertical.</string>
+    <string name="toast_tile_added">Mosaico añadido.</string>
+    <string name="toast_tile_already_added">El mosaico ya está añadido.</string>
+    <string name="toast_tile_not_added">No se añadió el mosaico.</string>
+    <string name="toast_tile_failed">No se pudo añadir el mosaico. Añádelo desde la pantalla de edición de los ajustes rápidos.</string>
+</resources>

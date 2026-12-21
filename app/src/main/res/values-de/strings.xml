@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Manuell drehen</string>
+    <string name="tile_label">Bildschirmausrichtung</string>
+    <string name="mode_auto">Automatisch drehen</string>
+    <string name="mode_portrait">Hochformat</string>
+    <string name="mode_landscape">Querformat</string>
+    <string name="mode_reverse_landscape">Querformat (umgekehrt)</string>
+    <string name="tile_needs_permission">Berechtigung erforderlich</string>
+    <string name="setup_title">Kachel für Bildschirmdrehung</string>
+    <string name="step1_title">1. Ändern von Systemeinstellungen erlauben</string>
+    <string name="step1_granted">✓ Erlaubt</string>
+    <string name="step1_desc">Damit die App die Bildschirmausrichtung ändern kann, erlaube ihr \"Systemeinstellungen ändern\".</string>
+    <string name="step1_button">Zu den Berechtigungen</string>
+    <string name="step2_title">2. Kachel zu den Schnelleinstellungen hinzufügen</string>
+    <string name="step2_button">Kachel hinzufügen</string>
+    <string name="step2_manual">Öffne die Schnelleinstellungen, tippe auf den Stift (Bearbeiten) und füge die Kachel \"Bildschirmausrichtung\" hinzu.</string>
+    <string name="step3_title">3. (Empfohlen) Integrierte Drehen-Schaltfläche ausschalten</string>
+    <string name="step3_desc">Wenn die automatische Drehung aus ist, erscheint jedes Mal, wenn du das Handy zur Seite kippst, eine kleine Drehen-Schaltfläche in der Bildschirmecke. Da du die Ausrichtung jetzt mit dieser Kachel wechselst, ist es praktischer, diese Schaltfläche auszuschalten.\n\n① Wische vom oberen Bildschirmrand nach unten, um die Schnelleinstellungen zu öffnen.\n② Halte die Schaltfläche \"Hochformat\" (Schloss-Symbol) oder \"Automatisch drehen\" gedrückt.\n③ Schalte die Option aus, die die Drehen-Schaltfläche unten am Bildschirm anzeigt.\n\nDie Einstellung bleibt danach aus, und die Kachel dieser App funktioniert weiterhin normal.</string>
+    <string name="usage_note">Jedes Tippen auf die Kachel wechselt zwischen Hoch- und Querformat. War die automatische Drehung anfangs an, wird sie beim Zurückwechseln ins Hochformat wieder eingeschaltet.</string>
+    <string name="toast_tile_added">Kachel hinzugefügt.</string>
+    <string name="toast_tile_already_added">Die Kachel ist bereits hinzugefügt.</string>
+    <string name="toast_tile_not_added">Die Kachel wurde nicht hinzugefügt.</string>
+    <string name="toast_tile_failed">Die Kachel konnte nicht hinzugefügt werden. Bitte füge sie im Bearbeitungsmodus der Schnelleinstellungen hinzu.</string>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Rotation manuelle</string>
+    <string name="tile_label">Orientation de l\'écran</string>
+    <string name="mode_auto">Rotation automatique</string>
+    <string name="mode_portrait">Portrait</string>
+    <string name="mode_landscape">Paysage</string>
+    <string name="mode_reverse_landscape">Paysage (inversé)</string>
+    <string name="tile_needs_permission">Autorisation requise</string>
+    <string name="setup_title">Vignette de rotation de l\'écran</string>
+    <string name="step1_title">1. Autoriser la modification des paramètres système</string>
+    <string name="step1_granted">✓ Autorisé</string>
+    <string name="step1_desc">Pour changer l\'orientation de l\'écran, autorisez cette appli à « Modifier les paramètres système ».</string>
+    <string name="step1_button">Ouvrir les autorisations</string>
+    <string name="step2_title">2. Ajouter la vignette aux paramètres rapides</string>
+    <string name="step2_button">Ajouter la vignette</string>
+    <string name="step2_manual">Ouvrez les paramètres rapides, appuyez sur le crayon (modifier) et ajoutez la vignette « Orientation de l\'écran ».</string>
+    <string name="step3_title">3. (Recommandé) Désactiver le bouton de rotation intégré</string>
+    <string name="step3_desc">Lorsque la rotation automatique est désactivée, un petit bouton de rotation apparaît dans un coin de l\'écran chaque fois que vous inclinez le téléphone sur le côté. Comme vous changez maintenant l\'orientation avec cette vignette, il est plus pratique de désactiver ce bouton.\n\n① Faites glisser votre doigt vers le bas depuis le haut de l\'écran pour ouvrir les paramètres rapides.\n② Appuyez longuement sur le bouton « Portrait » (icône de cadenas) ou « Rotation automatique ».\n③ Désactivez l\'option qui affiche le bouton de rotation en bas de l\'écran.\n\nCe réglage reste désactivé ensuite, et la vignette de cette appli continue de fonctionner normalement.</string>
+    <string name="usage_note">Chaque appui sur la vignette alterne entre portrait et paysage. Si la rotation automatique était activée au départ, elle se réactive quand vous revenez en portrait.</string>
+    <string name="toast_tile_added">Vignette ajoutée.</string>
+    <string name="toast_tile_already_added">La vignette est déjà ajoutée.</string>
+    <string name="toast_tile_not_added">La vignette n\'a pas été ajoutée.</string>
+    <string name="toast_tile_failed">Impossible d\'ajouter la vignette. Ajoutez-la depuis l\'écran de modification des paramètres rapides.</string>
+</resources>
